@@ -72,6 +72,10 @@ GFXMint provides a pure CC0 1.0 visual game‑asset library for Unity, Godot, Un
 
 Everything profiled for GFXMint is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/gfxmint-com/](https://apis.io/providers/gfxmint-com/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [MCP](https://apis.io/apis/gfxmint-com/mcp/)
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
@@ -101,18 +105,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 19.1** — emerging · rubric 0.30.0 · scored 2026-12-12
+**Kin Score 21.6** — emerging · rubric 0.30.0 · scored 2026-12-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 55.0 |
+| Discoverability | 75.0 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 14.3 |
-| Access clarity | 59.1 |
+| Access clarity | 61.7 |
 
-**Agent readiness 3.0** — human-only
+**Agent readiness 3.4** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
